@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CarPool - Become a driver</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <nav></nav>
+  <main>
+    <h1>Become a driver</h1>
+    <div id="status" class="card"></div>
+    <form id="driver-form" class="card">
+      <h2>Your licence and car</h2>
+      <div class="row">
+        <div><label for="licence">Driving licence number</label><input id="licence" required></div>
+        <div><label for="make">Car make</label><input id="make" placeholder="e.g. Toyota" required></div>
+        <div><label for="model">Model</label><input id="model" placeholder="e.g. Corolla" required></div>
+        <div><label for="colour">Colour</label><input id="colour" required></div>
+        <div><label for="plate">Number plate</label><input id="plate" placeholder="e.g. LEA-1234" required></div>
+        <div><label for="seats">Passenger seats</label><input id="seats" type="number" value="4" min="1" max="7"></div>
+      </div>
+      <button type="submit">Send for approval</button>
+    </form>
+    <div id="message"></div>
+  </main>
+  <script src="/static/js/common.js"></script>
+  <script src="/static/js/driver.js"></script>
+</body>
+</html>

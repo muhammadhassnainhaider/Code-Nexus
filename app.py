@@ -34,7 +34,10 @@ def create_app(test_config=None):
     # Feature blueprints: each owner adds their two lines below.
   
     import notifications
-    app.register_blueprint(notifications.bp)  
+    app.register_blueprint(notifications.bp)
+  
+    import drivers
+    app.register_blueprint(drivers.bp)
 
     @app.route("/")
     def home():
