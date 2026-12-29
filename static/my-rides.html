@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CarPool - My rides</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <nav></nav>
+  <main>
+    <h1>My rides</h1>
+    <form id="ride-form" class="card">
+      <h2>Offer a ride</h2>
+      <div class="row">
+        <div><label for="origin">From</label><input id="origin" placeholder="e.g. DHA Phase 5" required></div>
+        <div><label for="destination">To</label><input id="destination" placeholder="e.g. UCP Campus" required></div>
+        <div><label for="pickup-area">Pickup area</label><select id="pickup-area"></select></div>
+        <div><label for="date">Date</label><input id="date" type="date" required></div>
+        <div><label for="time">Time</label><input id="time" type="time" value="08:00" required></div>
+        <div><label for="seats">Seats</label><input id="seats" type="number" value="3" min="1" max="7"></div>
+        <div><label for="price">Price per seat (Rs)</label><input id="price" type="number" value="200" min="1" max="1000"></div>
+      </div>
+      <button type="submit">Publish ride</button>
+    </form>
+    <div id="message"></div>
+    <h2>Rides I offered</h2>
+    <div id="rides"></div>
+  </main>
+  <script src="/static/js/common.js"></script>
+  <script src="/static/js/my-rides.js"></script>
+</body>
+</html>
