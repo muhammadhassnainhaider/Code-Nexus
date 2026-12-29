@@ -1,9 +1,0 @@
-__pycache__/
-*.pyc
-carpool.db
-.coverage
-htmlcov/
-.pytest_cache/
-venv/
-.venv/
-commit-kit/
