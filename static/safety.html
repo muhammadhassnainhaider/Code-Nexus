@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CarPool - Safety</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <nav></nav>
+  <main>
+    <h1>Safety</h1>
+    <div class="card">
+      <p>Press <b>SOS</b> if you feel unsafe on a ride. The admins are alerted straight away and you can call Rescue 1122 or the Police with one tap.</p>
+    </div>
+    <div id="message"></div>
+    <div id="numbers"></div>
+    <h2>My accepted rides</h2>
+    <div id="rides"></div>
+    <form id="report-form" class="card">
+      <h2>Report a user</h2>
+      <label for="report-user">Who?</label><select id="report-user"></select>
+      <label for="reason">What happened?</label><textarea id="reason" rows="3" required></textarea>
+      <button type="submit">Send report</button>
+    </form>
+  </main>
+  <script src="/static/js/common.js"></script>
+  <script src="/static/js/safety.js"></script>
+</body>
+</html>

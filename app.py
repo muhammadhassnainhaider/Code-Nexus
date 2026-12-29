@@ -45,6 +45,9 @@ def create_app(test_config=None):
     import bookings
     app.register_blueprint(bookings.bp)
 
+    import safety
+    app.register_blueprint(safety.bp)
+
     @app.route("/")
     def home():
         return send_from_directory(app.static_folder, "index.html")
