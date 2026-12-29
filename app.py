@@ -32,6 +32,9 @@ def create_app(test_config=None):
     import auth
     app.register_blueprint(auth.bp)
     # Feature blueprints: each owner adds their two lines below.
+  
+    import notifications
+    app.register_blueprint(notifications.bp)  
 
     @app.route("/")
     def home():
