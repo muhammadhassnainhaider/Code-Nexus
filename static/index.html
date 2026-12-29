@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CarPool - Log in</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <nav><span class="brand">CarPool</span><span style="color:white">Shared rides for university students in Lahore</span></nav>
+  <main>
+    <div class="row" style="grid-template-columns: 1fr 1fr;">
+      <div class="card">
+        <h2>Log in</h2>
+        <form id="login-form">
+          <label for="login-email">University email</label>
+          <input id="login-email" type="email" required>
+          <label for="login-password">Password</label>
+          <input id="login-password" type="password" required>
+          <button type="submit">Log in</button>
+        </form>
+        <div id="login-message"></div>
+      </div>
+      <div class="card">
+        <h2>Create an account</h2>
+        <form id="register-form">
+          <label for="name">Full name</label>
+          <input id="name" required>
+          <label for="email">University email</label>
+          <input id="email" type="email" required>
+          <label for="phone">Phone number</label>
+          <input id="phone" required>
+          <label for="password">Password (at least 8 characters)</label>
+          <input id="password" type="password" required>
+          <button type="submit">Register</button>
+        </form>
+        <div id="register-message"></div>
+      </div>
+    </div>
+  </main>
+  <script src="/static/js/common.js"></script>
+  <script src="/static/js/index.js"></script>
+</body>
+</html>
